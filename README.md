@@ -1,16 +1,20 @@
-## Hi there 👋
+# Good evening, I'm RaymondTabby 🧠
 
-<!--
-**RaymondTabby/RaymondTabby** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Security engineer · Building a game engine
 
-Here are some ideas to get you started:
+I'm a security engineer. Runs on caffeine and curiosity. Writing from Malaga Spain.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Languages
+
+- Learning Greek
+
+## Daily drivers
+
+- Go, Java & Kotlin, C, JavaScript, TypeScript & Node.js
+
+## What I'm up to
+
+- 🔨 Building an open-source library
+- 🧪 Exploring performance
+
+_Cheers!_
